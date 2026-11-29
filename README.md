@@ -5,16 +5,16 @@ Source: dbuild templates
 
 # Keycloak
 
-[![Build Status](https://img.shields.io/github/actions/workflow/status/daemonless/daemonless-keycloak/build.yaml?style=flat-square&label=Build&color=green)](https://github.com/daemonless/daemonless-keycloak/actions)
-[![Last Commit](https://img.shields.io/github/last-commit/daemonless/daemonless-keycloak?style=flat-square&label=Last+Commit&color=blue)](https://github.com/daemonless/daemonless-keycloak/commits)
-[![OCI Pulls](https://img.shields.io/docker/pulls/daemonless/daemonless-keycloak?style=flat-square&label=OCI+Pulls&color=blue)](https://hub.docker.com/r/daemonless/daemonless-keycloak)
+[![Build Status](https://img.shields.io/github/actions/workflow/status/daemonless/keycloak/build.yaml?style=flat-square&label=Build&color=green)](https://github.com/daemonless/keycloak/actions)
+[![Last Commit](https://img.shields.io/github/last-commit/daemonless/keycloak?style=flat-square&label=Last+Commit&color=blue)](https://github.com/daemonless/keycloak/commits)
+[![OCI Pulls](https://img.shields.io/docker/pulls/daemonless/keycloak?style=flat-square&label=OCI+Pulls&color=blue)](https://hub.docker.com/r/daemonless/keycloak)
 
 Open source identity and access management with single sign-on, OpenID Connect, OAuth 2.0 and SAML.
 
 | | |
 |---|---|
 | **Port** | 8080 |
-| **Registry** | `ghcr.io/joh-ku/daemonless-keycloak` |
+| **Registry** | `ghcr.io/daemonless/keycloak` |
 | **Source** | [https://github.com/keycloak/keycloak](https://github.com/keycloak/keycloak) |
 | **Website** | [https://www.keycloak.org/](https://www.keycloak.org/) |
 
@@ -34,9 +34,9 @@ Before deploying, ensure your host environment is ready. See the [Quick Start Gu
 
 ```yaml
 services:
-  daemonless-keycloak:
-    image: "ghcr.io/joh-ku/daemonless-keycloak:latest"
-    container_name: daemonless-keycloak
+  keycloak:
+    image: "ghcr.io/daemonless/keycloak:latest"
+    container_name: keycloak
     environment:
       - PUID=1000  # User ID for the application process
       - PGID=1000  # Group ID for the application process
@@ -53,8 +53,8 @@ services:
       # - KC_DB_PASSWORD=  # Database password
       # - JAVA_OPTS_KC_HEAP=  # JVM heap options, e.g. -Xms512m -Xmx1g. Default: 70% of the host's RAM
     volumes:
-      - "/containers/daemonless-keycloak:/config"
-      - "/containers/daemonless-keycloak/data:/data"
+      - "/containers/keycloak:/config"
+      - "/containers/keycloak/data:/data"
     ports:
       - "8080:8080"
     # always (not unless-stopped) so FreeBSD's podman rc.d auto-starts it at boot
@@ -69,7 +69,7 @@ Save as `compose.yaml`, then run `podman-compose up -d`.
 ```
 # .env
 
-DIRECTOR_PROJECT=daemonless-keycloak
+DIRECTOR_PROJECT=keycloak
 PUID=1000
 PGID=1000
 TZ=UTC
@@ -108,13 +108,13 @@ services:
         - KC_PROXY_HEADERS: !ENV '${KC_PROXY_HEADERS}'
         - KC_HEALTH_ENABLED: !ENV '${KC_HEALTH_ENABLED}'
     volumes:
-      - daemonless-keycloak: /config
-      - daemonless-keycloak_data: /data
+      - keycloak: /config
+      - keycloak_data: /data
 volumes:
-  daemonless-keycloak:
-    device: '/containers/daemonless-keycloak'
-  daemonless-keycloak_data:
-    device: '/containers/daemonless-keycloak/data'
+  keycloak:
+    device: '/containers/keycloak'
+  keycloak_data:
+    device: '/containers/keycloak/data'
 ```
 
 **Makejail**:
@@ -126,7 +126,7 @@ ARG tag=latest
 
 OPTION container=boot
 OPTION overwrite=force
-OPTION from=ghcr.io/joh-ku/daemonless-keycloak:${tag}
+OPTION from=ghcr.io/daemonless/keycloak:${tag}
 ```
 
 Save the files above, then run `appjail-director up`.
@@ -144,9 +144,9 @@ Save the files above, then run `appjail-director up`.
 
 ```yaml
 services:
-  daemonless-keycloak:
-    name: daemonless-keycloak
-    image: "ghcr.io/joh-ku/daemonless-keycloak:latest"
+  keycloak:
+    name: keycloak
+    image: "ghcr.io/daemonless/keycloak:latest"
     network:
       - mode: host
     environment:
@@ -160,8 +160,8 @@ services:
       - KC_PROXY_HEADERS=xforwarded
       - KC_HEALTH_ENABLED=true
     volumes:
-      - "/containers/daemonless-keycloak:/config"
-      - "/containers/daemonless-keycloak/data:/data"
+      - "/containers/keycloak:/config"
+      - "/containers/keycloak/data:/data"
 ```
 
 Save as `bastille-compose.yml`, then run `bastille up`.
@@ -229,3 +229,7 @@ FreeBSD, so the default heap is 70% of the host's RAM. Set
 **Architectures:** amd64, aarch64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
 **Base:** FreeBSD 15.1
+
+---
+
+Need help? Join our [Discord](https://discord.gg/Kb9tkhecZT) community.

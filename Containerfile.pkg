@@ -19,7 +19,7 @@ ENV HEALTHCHECK_URL="${HEALTHCHECK_ENDPOINT}" \
 
 LABEL org.opencontainers.image.title="Keycloak" \
       org.opencontainers.image.description="Open source identity and access management with single sign-on, OpenID Connect, OAuth 2.0 and SAML." \
-      org.opencontainers.image.source="https://github.com/daemonless/daemonless-keycloak" \
+      org.opencontainers.image.source="https://github.com/daemonless/keycloak" \
       org.opencontainers.image.url="https://www.keycloak.org/" \
       org.opencontainers.image.documentation="https://www.keycloak.org/documentation" \
       org.opencontainers.image.licenses="Apache-2.0" \
