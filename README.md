@@ -18,14 +18,33 @@ Open source identity and access management with single sign-on, OpenID Connect, 
 | **Source** | [https://github.com/keycloak/keycloak](https://github.com/keycloak/keycloak) |
 | **Website** | [https://www.keycloak.org/](https://www.keycloak.org/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `latest` | Official upstream Keycloak distribution on OpenJDK 25 (tracks latest release). | Most users — recommended. |
-| `pkg` / `pkg-quarterly` | **FreeBSD Quarterly**. Uses stable, tested packages. | Production stability. |
-| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
+## Commands
+
+As in the official image, the container command goes to `kc.sh`. Without
+one it runs `start` (production mode). Use `command: ["kc.sh", "start-dev"]`
+to try Keycloak in development mode.
+
+## Reverse proxy and TLS
+
+The example serves HTTP on 8080 behind a TLS-terminating reverse proxy.
+For TLS in Keycloak itself, drop `KC_HTTP_ENABLED`, set
+`KC_HTTPS_CERTIFICATE_FILE` and `KC_HTTPS_CERTIFICATE_KEY_FILE`, and
+publish 8443.
+
+## Database
+
+Without `KC_DB`, Keycloak uses an H2 file database on `/data`, which is
+not supported in production. Set `KC_DB`, `KC_DB_URL`, `KC_DB_USERNAME`
+and `KC_DB_PASSWORD` for PostgreSQL or MariaDB.
+
+## Memory
+
+All variants run OpenJDK 25. The JVM can't see jail memory limits on
+FreeBSD, so the default heap is 70% of the host's RAM. Set
+`JAVA_OPTS_KC_HEAP` (e.g. `-Xms512m -Xmx1g`) on shared hosts.
 
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -137,6 +156,14 @@ Save the files above, then run `appjail-director up`.
 >
 > To avoid exposing ports, just remove the `expose` option in your `appjail-director.yml` or from your command-line arguments.
 
+### Fjord
+
+Install and manage **Keycloak** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install keycloak
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -200,31 +227,12 @@ Save as `bastille-compose.yml`, then run `bastille up`.
 |------|----------|-------------|
 | `8080` | TCP | HTTP (KC_HTTP_ENABLED=true) |
 
-## Commands
-
-As in the official image, the container command goes to `kc.sh`. Without
-one it runs `start` (production mode). Use `command: ["kc.sh", "start-dev"]`
-to try Keycloak in development mode.
-
-## Reverse proxy and TLS
-
-The example serves HTTP on 8080 behind a TLS-terminating reverse proxy.
-For TLS in Keycloak itself, drop `KC_HTTP_ENABLED`, set
-`KC_HTTPS_CERTIFICATE_FILE` and `KC_HTTPS_CERTIFICATE_KEY_FILE`, and
-publish 8443.
-
-## Database
-
-Without `KC_DB`, Keycloak uses an H2 file database on `/data`, which is
-not supported in production. Set `KC_DB`, `KC_DB_URL`, `KC_DB_USERNAME`
-and `KC_DB_PASSWORD` for PostgreSQL or MariaDB.
-
-## Memory
-
-All variants run OpenJDK 25. The JVM can't see jail memory limits on
-FreeBSD, so the default heap is 70% of the host's RAM. Set
-`JAVA_OPTS_KC_HEAP` (e.g. `-Xms512m -Xmx1g`) on shared hosts.
-
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `latest` | Official upstream Keycloak distribution on OpenJDK 25 (tracks latest release). | Most users — recommended. |
+| `pkg` / `pkg-quarterly` | **FreeBSD Quarterly**. Uses stable, tested packages. | Production stability. |
+| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
 
 **Architectures:** amd64, aarch64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
