@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-07T00:28:28Z",
+  "generated": "2026-12-14T03:32:24Z",
   "image": "keycloak",
   "tags": {
     "latest-aarch64": {
       "app_version": "26.8.2",
       "arch": "aarch64",
-      "generated": "2026-12-07T00:24:50Z",
+      "generated": "2026-12-14T03:26:45Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2975,7 +2975,7 @@
     "pkg-aarch64": {
       "app_version": "26.8.2_1",
       "arch": "aarch64",
-      "generated": "2026-12-07T00:24:54Z",
+      "generated": "2026-12-14T03:26:50Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -6108,7 +6108,7 @@
     "pkg-latest-aarch64": {
       "app_version": "26.8.2_1",
       "arch": "aarch64",
-      "generated": "2026-12-07T00:24:58Z",
+      "generated": "2026-12-14T03:26:56Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -6427,7 +6427,7 @@
               "MIT"
             ],
             "name": "fontconfig",
-            "version": "2.18.3_1,1"
+            "version": "2.18.4,1"
           },
           {
             "licenses": [
@@ -6473,7 +6473,7 @@
               "MIT"
             ],
             "name": "harfbuzz",
-            "version": "15.0.0_1"
+            "version": "15.2.0_1"
           },
           {
             "licenses": [
