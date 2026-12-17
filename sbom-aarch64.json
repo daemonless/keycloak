@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-17T12:52:46Z",
+  "generated": "2026-12-17T23:35:41Z",
   "image": "keycloak",
   "tags": {
     "latest-aarch64": {
       "app_version": "26.8.3",
       "arch": "aarch64",
-      "generated": "2026-12-17T12:48:12Z",
+      "generated": "2026-12-17T23:31:32Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -266,7 +266,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -2975,7 +2975,7 @@
     "pkg-aarch64": {
       "app_version": "26.8.2_1",
       "arch": "aarch64",
-      "generated": "2026-12-17T12:48:17Z",
+      "generated": "2026-12-17T23:31:37Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -3236,7 +3236,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -6108,7 +6108,7 @@
     "pkg-latest-aarch64": {
       "app_version": "26.8.2_1",
       "arch": "aarch64",
-      "generated": "2026-12-17T12:48:22Z",
+      "generated": "2026-12-17T23:31:42Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
