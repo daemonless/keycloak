@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-17T23:35:41Z",
+  "generated": "2026-12-18T17:35:49Z",
   "image": "keycloak",
   "tags": {
     "latest-aarch64": {
       "app_version": "26.8.3",
       "arch": "aarch64",
-      "generated": "2026-12-17T23:31:32Z",
+      "generated": "2026-12-18T17:31:50Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2975,7 +2975,7 @@
     "pkg-aarch64": {
       "app_version": "26.8.2_1",
       "arch": "aarch64",
-      "generated": "2026-12-17T23:31:37Z",
+      "generated": "2026-12-18T17:31:55Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -6108,7 +6108,7 @@
     "pkg-latest-aarch64": {
       "app_version": "26.8.2_1",
       "arch": "aarch64",
-      "generated": "2026-12-17T23:31:42Z",
+      "generated": "2026-12-18T17:32:00Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -6532,7 +6532,7 @@
               "APACHE20"
             ],
             "name": "lerc",
-            "version": "4.3.0"
+            "version": "4.3.1"
           },
           {
             "licenses": [
@@ -6723,7 +6723,7 @@
               "APACHE20"
             ],
             "name": "py312-packaging",
-            "version": "26.3"
+            "version": "26.4"
           },
           {
             "licenses": [
@@ -6766,7 +6766,7 @@
               "BSD3CLAUSE"
             ],
             "name": "zstd",
-            "version": "1.5.7_3"
+            "version": "1.6.0_1"
           }
         ],
         "go": [],
@@ -9218,7 +9218,7 @@
           {
             "name": "packaging",
             "purl": "",
-            "version": "26.3"
+            "version": "26.4"
           }
         ],
         "ruby": [],
