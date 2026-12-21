@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-18T15:32:32Z",
+  "generated": "2026-12-21T18:42:53Z",
   "image": "keycloak",
   "tags": {
     "latest-amd64": {
-      "app_version": "26.8.3",
+      "app_version": "26.8.4",
       "arch": "amd64",
-      "generated": "2026-12-16T10:35:20Z",
+      "generated": "2026-12-21T18:42:05Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2498,192 +2498,192 @@
           {
             "name": "org.keycloak:keycloak-account-ui",
             "purl": "",
-            "version": "26.8.3"
+            "version": "26.8.4"
           },
           {
             "name": "org.keycloak:keycloak-admin-cli",
             "purl": "",
-            "version": "26.8.3"
+            "version": "26.8.4"
           },
           {
             "name": "org.keycloak:keycloak-admin-ui",
             "purl": "",
-            "version": "26.8.3"
+            "version": "26.8.4"
           },
           {
             "name": "org.keycloak:keycloak-admin-v2-api",
             "purl": "",
-            "version": "26.8.3"
+            "version": "26.8.4"
           },
           {
             "name": "org.keycloak:keycloak-admin-v2-services",
             "purl": "",
-            "version": "26.8.3"
+            "version": "26.8.4"
           },
           {
             "name": "org.keycloak:keycloak-authz-policy-common",
             "purl": "",
-            "version": "26.8.3"
+            "version": "26.8.4"
           },
           {
             "name": "org.keycloak:keycloak-authzen-services",
             "purl": "",
-            "version": "26.8.3"
+            "version": "26.8.4"
           },
           {
             "name": "org.keycloak:keycloak-common",
             "purl": "",
-            "version": "26.8.3"
+            "version": "26.8.4"
           },
           {
             "name": "org.keycloak:keycloak-config-api",
             "purl": "",
-            "version": "26.8.3"
+            "version": "26.8.4"
           },
           {
             "name": "org.keycloak:keycloak-core",
             "purl": "",
-            "version": "26.8.3"
+            "version": "26.8.4"
           },
           {
             "name": "org.keycloak:keycloak-crypto-default",
             "purl": "",
-            "version": "26.8.3"
+            "version": "26.8.4"
           },
           {
             "name": "org.keycloak:keycloak-crypto-fips1402",
             "purl": "",
-            "version": "26.8.3"
+            "version": "26.8.4"
           },
           {
             "name": "org.keycloak:keycloak-ipatuura-federation",
             "purl": "",
-            "version": "26.8.3"
+            "version": "26.8.4"
           },
           {
             "name": "org.keycloak:keycloak-kerberos-federation",
             "purl": "",
-            "version": "26.8.3"
+            "version": "26.8.4"
           },
           {
             "name": "org.keycloak:keycloak-ldap-federation",
             "purl": "",
-            "version": "26.8.3"
+            "version": "26.8.4"
           },
           {
             "name": "org.keycloak:keycloak-model-infinispan",
             "purl": "",
-            "version": "26.8.3"
+            "version": "26.8.4"
           },
           {
             "name": "org.keycloak:keycloak-model-jpa",
             "purl": "",
-            "version": "26.8.3"
+            "version": "26.8.4"
           },
           {
             "name": "org.keycloak:keycloak-model-storage",
             "purl": "",
-            "version": "26.8.3"
+            "version": "26.8.4"
           },
           {
             "name": "org.keycloak:keycloak-model-storage-private",
             "purl": "",
-            "version": "26.8.3"
+            "version": "26.8.4"
           },
           {
             "name": "org.keycloak:keycloak-model-storage-services",
             "purl": "",
-            "version": "26.8.3"
+            "version": "26.8.4"
           },
           {
             "name": "org.keycloak:keycloak-quarkus-server",
             "purl": "",
-            "version": "26.8.3"
+            "version": "26.8.4"
           },
           {
             "name": "org.keycloak:keycloak-quarkus-server-app",
             "purl": "",
-            "version": "26.8.3"
+            "version": "26.8.4"
           },
           {
             "name": "org.keycloak:keycloak-quarkus-server-deployment",
             "purl": "",
-            "version": "26.8.3"
+            "version": "26.8.4"
           },
           {
             "name": "org.keycloak:keycloak-rest-admin-ui-ext",
             "purl": "",
-            "version": "26.8.3"
+            "version": "26.8.4"
           },
           {
             "name": "org.keycloak:keycloak-saml-core",
             "purl": "",
-            "version": "26.8.3"
+            "version": "26.8.4"
           },
           {
             "name": "org.keycloak:keycloak-saml-core-public",
             "purl": "",
-            "version": "26.8.3"
+            "version": "26.8.4"
           },
           {
             "name": "org.keycloak:keycloak-scim-core",
             "purl": "",
-            "version": "26.8.3"
+            "version": "26.8.4"
           },
           {
             "name": "org.keycloak:keycloak-scim-model",
             "purl": "",
-            "version": "26.8.3"
+            "version": "26.8.4"
           },
           {
             "name": "org.keycloak:keycloak-scim-services",
             "purl": "",
-            "version": "26.8.3"
+            "version": "26.8.4"
           },
           {
             "name": "org.keycloak:keycloak-server-spi",
             "purl": "",
-            "version": "26.8.3"
+            "version": "26.8.4"
           },
           {
             "name": "org.keycloak:keycloak-server-spi-private",
             "purl": "",
-            "version": "26.8.3"
+            "version": "26.8.4"
           },
           {
             "name": "org.keycloak:keycloak-services",
             "purl": "",
-            "version": "26.8.3"
+            "version": "26.8.4"
           },
           {
             "name": "org.keycloak:keycloak-ssf-core",
             "purl": "",
-            "version": "26.8.3"
+            "version": "26.8.4"
           },
           {
             "name": "org.keycloak:keycloak-ssf-services",
             "purl": "",
-            "version": "26.8.3"
+            "version": "26.8.4"
           },
           {
             "name": "org.keycloak:keycloak-ssf-transmitter",
             "purl": "",
-            "version": "26.8.3"
+            "version": "26.8.4"
           },
           {
             "name": "org.keycloak:keycloak-sssd-federation",
             "purl": "",
-            "version": "26.8.3"
+            "version": "26.8.4"
           },
           {
             "name": "org.keycloak:keycloak-themes",
             "purl": "",
-            "version": "26.8.3"
+            "version": "26.8.4"
           },
           {
             "name": "org.keycloak:keycloak-themes-vendor",
             "purl": "",
-            "version": "26.8.3"
+            "version": "26.8.4"
           },
           {
             "name": "org.latencyutils:LatencyUtils",
