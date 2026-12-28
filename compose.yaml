@@ -10,6 +10,10 @@ x-daemonless:
   freshports_url: "https://www.freshports.org/net/keycloak/"
   user: "bsd"
   appjail: true
+  web_port: 8080
+  login:
+    user: "${KC_BOOTSTRAP_ADMIN_USERNAME:-admin}"
+    password: "${KC_BOOTSTRAP_ADMIN_PASSWORD}"
   tags: [sso, identity, oidc, oauth2, saml]
   cli: [kc.sh, kcadm.sh, kcreg.sh]
 
