@@ -1,4 +1,4 @@
-ARG BASE_VERSION=15.1
+ARG BASE_VERSION=15
 ARG APP_VERSION=""
 ARG UPSTREAM_URL="https://api.github.com/repos/keycloak/keycloak/releases/latest"
 ARG UPSTREAM_JQ=".tag_name"
@@ -12,10 +12,11 @@ ARG APP_VERSION
 ARG UPSTREAM_URL
 ARG UPSTREAM_JQ
 
-RUN set -eux; \
+RUN --mount=type=secret,id=github_token \
+    set -eux; \
     VERSION="${APP_VERSION}"; \
     if [ -z "${VERSION}" ]; then \
-        VERSION=$(fetch -qo - "${UPSTREAM_URL}" | jq -r "${UPSTREAM_JQ}"); \
+        VERSION=$(daemonless fetch --jq "${UPSTREAM_JQ}" "${UPSTREAM_URL}"); \
     fi; \
     [ -n "${VERSION}" ] && [ "${VERSION}" != "null" ] || exit 1; \
     DIST="https://github.com/keycloak/keycloak/releases/download/${VERSION}/keycloak-${VERSION}.tar.gz"; \
